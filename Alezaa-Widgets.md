@@ -14,3 +14,7 @@ style="max-width: 534px; height: 240px; overflow: auto;"></div>
 	</body>
 </html>
 ```
+
+## Demos
+
+[http://d2hya8pd1qsbdg.cloudfront.net/alezaa-widgets/search.html](http://d2hya8pd1qsbdg.cloudfront.net/alezaa-widgets/search.html)
