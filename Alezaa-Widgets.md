@@ -5,7 +5,7 @@
 	<head></head>
 	<body>
 		<div id="container" class="container">
-			<div class="alezaa-widget recommendation" data-title="Sách liên quan" style="max-width: 534px; height: 230px; overflow: auto;"></div>
+			<div class="alezaa-widget recommend" data-title="" style="max-width: 534px; height: 230px; overflow: auto;"></div>
 		</div>
 
 		<script type="text/javascript" src="//d2hya8pd1qsbdg.cloudfront.net/alezaa-widgets/search.js"></script>
